@@ -25,8 +25,8 @@ Here are some ideas to get you started:
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#41](https://github.com/jumping2000/advancedRAG/pull/41) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
-2. 💪 Opened PR [#41](https://github.com/jumping2000/advancedRAG/pull/41) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
+1. 🎉 Merged PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
+2. 💪 Opened PR [#10](https://github.com/jumping2000/picobot/pull/10) in [jumping2000/picobot](https://github.com/jumping2000/picobot)
 3. 🎉 Merged PR [#40](https://github.com/jumping2000/advancedRAG/pull/40) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
 4. 💪 Opened PR [#40](https://github.com/jumping2000/advancedRAG/pull/40) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
 5. 🎉 Merged PR [#39](https://github.com/jumping2000/advancedRAG/pull/39) in [jumping2000/advancedRAG](https://github.com/jumping2000/advancedRAG)
